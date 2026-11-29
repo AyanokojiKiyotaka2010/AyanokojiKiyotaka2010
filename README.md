@@ -1,303 +1,71 @@
+# Jay Parmar
+
 <div align="center">
 
-AyanokojiKiyotaka2010
+**CSE Student · Software Developer · Research Enthusiast**
 
-CSE Student · Software Developer · Researcher · Problem Solver
+*Building software, exploring algorithms, and understanding how things work.*
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=820&lines=Building+systems+that+solve+real+problems.;Exploring+algorithms%2C+AI%2C+systems%2C+and+computational+research.;Learning+by+building%2C+measuring%2C+and+optimizing.;Computer+Science+%7C+Algorithms+%7C+Research" alt="Typing SVG" />
-
-<br>
-
-
-
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/AyanokojiKiyotaka2010)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jay-parmar-19b524384)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/Demon0f4thGen/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=flat&logo=codeforces&logoColor=white)](https://codeforces.com/profile/JayParmar_0607)
 
 </div>
 
-About Me
+---
 
-I'm a Computer Science and Engineering student interested in the intersection of:
+## About
 
-Algorithms and problem solving
+I'm a Computer Science and Engineering student at SVNIT interested in building software and exploring the mathematical ideas behind computation.
 
-Software engineering and system design
+My primary interests include:
 
-Artificial Intelligence and Machine Learning
+- **Algorithms & Mathematics:** Algorithm design, optimization, number theory and computational experiments.
+- **Artificial Intelligence:** Machine learning, deep learning and computer vision.
+- **Software Engineering:** Backend development, databases and full-stack applications.
+- **Systems:** C/C++, performance and low-level programming.
 
-Computer Vision and Deep Learning
+I value understanding the underlying concepts, not just making things work.
 
-Computational mathematics and research
+## Selected Work
 
-Databases and backend systems
+| Project | Description |
+|---|---|
+| [Problem Tracker](https://github.com/AyanokojiKiyotaka2010/problem-tracker) | A Next.js application for tracking problem-solving work. |
+| [MindOS](https://github.com/AyanokojiKiyotaka2010/MindOS) | An ongoing project exploring database-driven application architecture. |
+| [Scope-creeps](https://github.com/Kirtanagrawal916/Scope-creeps) | Collaborative software development. |
 
-Systems programming and developer tooling
+Some of my other projects remain private while under active development.
 
-I prefer understanding why something works rather than treating a tool, framework, or abstraction as a black box.
+[Explore all repositories →](https://github.com/AyanokojiKiyotaka2010?tab=repositories)
 
-Build → Understand → Experiment → Measure → Optimize
+## Languages
 
-Research & Technical Interests
-
-Area
-
-Focus
-
-Algorithms
-
-Data Structures · Optimization · Problem Solving
-
-Computational Mathematics
-
-Number Theory · Experimental Mathematics · Performance Analysis
-
-Artificial Intelligence
-
-Machine Learning · Deep Learning · Intelligent Systems
-
-Computer Vision
-
-Object Detection · OCR · Image Processing
-
-Software Engineering
-
-Backend Systems · APIs · Databases · System Design
-
-Systems
-
-C/C++ · Low-Level Programming · Developer Tools
-
-Research
-
-Algorithmic Experiments · Reproducibility · Computational Analysis
-
-Tech Stack
-
-Programming Languages
-
-<p align="left">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="45" height="45" alt="C" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="45" height="45" alt="C++" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="45" height="45" alt="Java" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" height="45" alt="Python" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="45" height="45" alt="TypeScript" />
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts,html,css,sql" />
 </p>
 
-C · C++ · Java · Python · JavaScript · TypeScript · SQL
+## Frameworks & Tools
 
-AI / ML / Computer Vision
-
-<p align="left">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" width="45" height="45" alt="OpenCV" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" height="45" alt="Python" />
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind,mongodb,mysql,opencv,git,github,latex" />
 </p>
 
-Machine Learning · Deep Learning · Computer Vision · Object Detection · OCR · Image Processing
-
-Web / Backend
-
-<p align="left">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45" height="45" alt="HTML5" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45" height="45" alt="CSS3" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="45" height="45" alt="Tailwind CSS" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="45" height="45" alt="Next.js" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="45" height="45" alt="Node.js" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="45" height="45" alt="Express.js" />
-</p>
-
-HTML · CSS · Tailwind CSS · Next.js · Node.js · Express.js
-
-Databases
-
-<p align="left">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="45" height="45" alt="MySQL" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="45" height="45" alt="MongoDB" />
-</p>
-
-MySQL · MongoDB
-
-Tools & Engineering
-
-<p align="left">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" height="45" alt="Git" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="45" height="45" alt="GitHub" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="45" height="45" alt="VS Code" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/latex/latex-original.svg" width="45" height="45" alt="LaTeX" />
-</p>
-
-Git · GitHub · VS Code · LaTeX
-
-Selected Work
-
-Public Research
-
-geo-sum-prime-research
-
-C · Computational Number Theory · Experimental Research
-
-Research-oriented computational work involving prime-related mathematical problems and algorithmic experimentation.
-
-Visibility: Public
-
-Private Research & Engineering
-
-A number of additional projects are currently under private development across areas including:
-
-Systems & Algorithms — C/C++ projects involving engines, search, low-level programming, and performance-oriented implementation.
-
-Software Engineering — TypeScript/JavaScript applications involving productivity, search, data management, and backend architecture.
-
-Developer Tools & AI Systems — Experiments involving developer tooling, AI-assisted workflows, and context-oriented systems.
-
-Computer Vision & AI — Work involving vehicle analysis, tracking, OCR, image processing, and intelligent systems.
-
-Web & Full-Stack Development — Frontend, backend, and portfolio-oriented applications using modern web technologies.
-
-These repositories remain private while they are being developed, tested, or prepared for public release.
-
-Open Source & Collaboration
-
-I also contribute to projects outside my own repositories.
-
-Scope-creeps
-
-Contributed to Kirtanagrawal916/Scope-creeps, with work tracked through GitHub's contribution history.
-
-GitHub Analytics
+## GitHub Activity
 
 <div align="center">
 
-Profile Overview
+<img src="./assets/profile/overview.dark.svg" alt="GitHub activity overview" width="100%"/>
 
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="./assets/profile/overview.dark.svg">
-<img src="./assets/profile/overview.light.svg" alt="GitHub profile overview" width="100%">
-</picture>
-
-Contribution History
-
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="./assets/profile/lifetime.dark.svg">
-<img src="./assets/profile/lifetime.light.svg" alt="GitHub contribution history" width="100%">
-</picture>
-
-Contributions & Streak
-
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="./assets/profile/contributions.dark.svg">
-<img src="./assets/profile/contributions.light.svg" alt="GitHub contribution history and streak" width="100%">
-</picture>
-
-Contribution Composition
-
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="./assets/profile/composition.dark.svg">
-<img src="./assets/profile/composition.light.svg" alt="GitHub contribution composition" width="100%">
-</picture>
-
-Activity Rhythm
-
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="./assets/profile/rhythm.dark.svg">
-<img src="./assets/profile/rhythm.light.svg" alt="GitHub activity rhythm" width="100%">
-</picture>
-
-Language Distribution
-
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="./assets/profile/languages.dark.svg">
-<img src="./assets/profile/languages.light.svg" alt="GitHub language distribution" width="100%">
-</picture>
+<img src="./assets/profile/languages.dark.svg" alt="Language distribution" width="100%"/>
 
 </div>
 
-Engineering & Research Approach
-
-        ┌──────────────────────┐
-        │      Understand      │
-        │   the problem first  │
-        └──────────┬───────────┘
-                   │
-                   ▼
-        ┌──────────────────────┐
-        │     Study Theory     │
-        │   and constraints    │
-        └──────────┬───────────┘
-                   │
-                   ▼
-        ┌──────────────────────┐
-        │      Implement       │
-        │   a working system   │
-        └──────────┬───────────┘
-                   │
-                   ▼
-        ┌──────────────────────┐
-        │       Measure        │
-        │ performance/behavior │
-        └──────────┬───────────┘
-                   │
-                   ▼
-        ┌──────────────────────┐
-        │      Optimize        │
-        │ identify bottlenecks │
-        └──────────┬───────────┘
-                   │
-                   ▼
-        ┌──────────────────────┐
-        │   Document & Repeat  │
-        └──────────────────────┘
-
-The objective is not simply to make something work, but to understand why it works, how it behaves, and where it can be improved.
-
-Current Direction
-
-Computer Science
-│
-├── Algorithms
-│   ├── Data Structures
-│   ├── Optimization
-│   └── Problem Solving
-│
-├── Computational Research
-│   ├── Number Theory
-│   ├── Experimental Mathematics
-│   └── Performance Analysis
-│
-├── Artificial Intelligence
-│   ├── Machine Learning
-│   ├── Deep Learning
-│   └── Computer Vision
-│
-├── Systems
-│   ├── C / C++
-│   ├── Developer Tools
-│   └── Low-Level Concepts
-│
-└── Software Engineering
-    ├── Backend
-    ├── Databases
-    ├── APIs
-    └── Full-Stack Development
-
-Currently Exploring
-
-Algorithm design and optimization
-
-Computational number theory
-
-Computer vision and intelligent systems
-
-Deep learning
-
-Systems programming
-
-Backend and full-stack architecture
-
-Performance-oriented software development
-
-Reproducible computational experiments
+---
 
 <div align="center">
 
-Research. Build. Measure. Understand.
+*Research · Build · Measure · Understand.*
 
 </div>
